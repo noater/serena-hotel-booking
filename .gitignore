@@ -1,0 +1,27 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Generated Prisma files
+/generated/prisma/
+
+# Build output
+dist/
+build/
+
+# Logs
+logs/
+*.log
+
+# Local AI tools
+.claude/
+.windsurf/
+
+# Local system files
+.DS_Store
+Thumbs.db
